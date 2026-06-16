@@ -1,0 +1,5 @@
+# Normalize line endings: LF in the repo, scripts stay executable on Linux CI.
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.jpg binary

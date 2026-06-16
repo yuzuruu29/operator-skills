@@ -1,0 +1,14 @@
+{
+  "number": "2026-014",
+  "from": "Juan Dela Cruz Studio",
+  "to": "Acme Coffee Co.",
+  "issue_date": "2026-06-16",
+  "terms": "net 15",
+  "currency_symbol": "PHP ",
+  "tax_rate": 0,
+  "line_items": [
+    { "description": "Landing page copy", "quantity": 8, "unit_price": 1500 },
+    { "description": "Two ad angles", "quantity": 1, "unit_price": 3000 }
+  ],
+  "notes": "Payment via bank transfer. Thank you."
+}
